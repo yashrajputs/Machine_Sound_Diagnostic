@@ -1,4 +1,4 @@
-# Machine Sound Diagnostic
+## Machine Sound Diagnostic
 
 A deep learning project for detecting anomalies in machine sounds using autoencoders. The system is trained on normal machine sounds and can detect faults or anomalies by analyzing reconstruction errors.
 
